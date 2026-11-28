@@ -1,6 +1,6 @@
 # Tema 01. Ejercicios
 
-Para cada caso: ¿qué principio se afectó?, ¿qué falló? y ¿qué harías? Las soluciones están en `../soluciones/soluciones_01.md`.
+Para cada caso: ¿qué principio se afectó?, ¿qué falló? y ¿qué harías? Las soluciones están en `soluciones.md`.
 
 ## Caso 1
 

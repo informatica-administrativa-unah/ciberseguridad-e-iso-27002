@@ -36,9 +36,9 @@ Cada carpeta tiene lo mismo:
 ```
 04_Controles_e_ISO_27002/
 ├── teoria.md          el capítulo: explicación, casos resueltos, errores comunes y preguntas de repaso
-├── ejemplos/          un documento o script de ejemplo
-├── ejercicios/        10 casos y ejercicios de dificultad creciente
-└── soluciones/        respuestas modelo
+├── ejemplo_*          un documento o script de ejemplo
+├── ejercicios.md      10 casos y ejercicios de dificultad creciente
+└── soluciones.md      respuestas modelo
 ```
 
 ## Cómo estudiar con esto

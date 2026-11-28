@@ -1,7 +1,7 @@
 """Revisa una contraseña contra reglas inspiradas en NIST SP 800 63B rev. 4.
 
 Uso:
-    python 05_Contrasenas_y_MFA/ejemplos/01_revisar_contrasena.py --usuario kmendoza
+    python 05_Contrasenas_y_MFA/ejemplo_01_revisar_contrasena.py --usuario kmendoza
     (te pide la contraseña sin mostrarla en pantalla)
 
 Reglas que revisa:
